@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 384" width="1000" height="384" role="img" aria-labelledby="t d">
+  <title id="t">Ujjwal Raj - DevOps and Cloud Engineer</title>
+  <desc id="d">Terminal window introducing Ujjwal Raj, MCA student and DevOps and Cloud engineer, next to a CI pipeline that passes push, lint, test, docker build and scan, deploy.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0f1a2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.08" r="0.7">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.05" cy="1" r="0.6">
+      <stop offset="0" stop-color="#3fb950" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a5d6ff"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect width="1000" height="384" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+    .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .stage { animation: lit 7s ease-in-out infinite; }
+    @keyframes lit {
+      0%, 8%   { stroke: #30363d; fill: #161b22; }
+      14%, 78% { stroke: #3fb950; fill: #12261a; }
+      92%, 100% { stroke: #30363d; fill: #161b22; }
+    }
+    .tick { animation: tick 7s ease-in-out infinite; opacity: 0; }
+    @keyframes tick { 0%, 8% { opacity: 0; } 14%, 78% { opacity: 1; } 92%, 100% { opacity: 0; } }
+    .flow { stroke-dasharray: 4 5; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -9; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .stage, .tick, .flow { animation: none; }
+      .stage { stroke: #3fb950; fill: #12261a; }
+      .tick { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="384" fill="url(#bg)"/>
+    <rect width="1000" height="384" fill="url(#grid)"/>
+    <rect width="1000" height="384" fill="url(#glow)"/>
+    <rect width="1000" height="384" fill="url(#glow2)"/>
+
+    <!-- Terminal window -->
+    <rect x="28" y="28" width="610" height="328" rx="14" fill="#0d1117" fill-opacity="0.88" stroke="#30363d"/>
+    <path d="M28 42a14 14 0 0 1 14-14h582a14 14 0 0 1 14 14v26H28z" fill="#161b22"/>
+    <line x1="28" y1="68" x2="638" y2="68" stroke="#30363d"/>
+    <circle cx="52" cy="48" r="7" fill="#ff5f56"/>
+    <circle cx="76" cy="48" r="7" fill="#ffbd2e"/>
+    <circle cx="100" cy="48" r="7" fill="#27c93f"/>
+    <text x="333" y="54" text-anchor="middle" class="mono" font-size="15" fill="#8b949e">ujjwal@devops: ~</text>
+
+    <text x="56" y="106" class="mono" font-size="21" fill="#7ee787">$ <tspan fill="#c9d1d9">whoami</tspan></text>
+    <text x="54" y="182" class="sans" font-size="78" font-weight="700" fill="url(#name)">Ujjwal Raj</text>
+    <text x="57" y="226" class="sans" font-size="34" font-weight="600" fill="#58a6ff">DevOps &amp; Cloud Engineer</text>
+    <text x="57" y="262" class="mono" font-size="19" fill="#8b949e">MCA student &#183; Galgotias University</text>
+    <text x="57" y="288" class="mono" font-size="19" fill="#8b949e">Noida, India</text>
+
+    <!-- Skill chips (the four tags from ujjwalraj.in) -->
+    <g class="mono" font-size="16" font-weight="600">
+      <rect x="56" y="303" width="82" height="34" rx="17" fill="#1f6feb" fill-opacity="0.18" stroke="#1f6feb"/>
+      <text x="97" y="326" text-anchor="middle" fill="#79c0ff">CI/CD</text>
+      <rect x="148" y="303" width="92" height="34" rx="17" fill="#1f6feb" fill-opacity="0.18" stroke="#1f6feb"/>
+      <text x="194" y="326" text-anchor="middle" fill="#79c0ff">Docker</text>
+      <rect x="250" y="303" width="68" height="34" rx="17" fill="#1f6feb" fill-opacity="0.18" stroke="#1f6feb"/>
+      <text x="284" y="326" text-anchor="middle" fill="#79c0ff">AWS</text>
+      <rect x="328" y="303" width="158" height="34" rx="17" fill="#1f6feb" fill-opacity="0.18" stroke="#1f6feb"/>
+      <text x="407" y="326" text-anchor="middle" fill="#79c0ff">GitHub Actions</text>
+    </g>
+    <rect x="504" y="309" width="12" height="22" fill="#7ee787" class="cursor"/>
+
+    <!-- Pipeline motif: the stages of the weather app's ci.yml -->
+    <text x="672" y="52" class="mono" font-size="17" fill="#8b949e">ci.yml</text>
+    <circle cx="966" cy="46" r="6" fill="#3fb950"/>
+    <text x="954" y="52" text-anchor="end" class="mono" font-size="17" fill="#3fb950">passing</text>
+
+    <g class="mono" font-size="19" fill="#c9d1d9">
+      <line x1="700" y1="108" x2="700" y2="126" stroke="#3fb950" stroke-width="2" class="flow"/>
+      <line x1="700" y1="166" x2="700" y2="184" stroke="#3fb950" stroke-width="2" class="flow"/>
+      <line x1="700" y1="224" x2="700" y2="242" stroke="#3fb950" stroke-width="2" class="flow"/>
+      <line x1="700" y1="282" x2="700" y2="300" stroke="#3fb950" stroke-width="2" class="flow"/>
+
+      <rect class="stage" x="672" y="68" width="296" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5" style="animation-delay:0s"/>
+      <text x="728" y="95">push</text>
+      <path class="tick" d="M686 88l6 6 11-12" fill="none" stroke="#3fb950" stroke-width="3" style="animation-delay:0s"/>
+
+      <rect class="stage" x="672" y="126" width="296" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5" style="animation-delay:.6s"/>
+      <text x="728" y="153">lint</text>
+      <path class="tick" d="M686 146l6 6 11-12" fill="none" stroke="#3fb950" stroke-width="3" style="animation-delay:.6s"/>
+
+      <rect class="stage" x="672" y="184" width="296" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5" style="animation-delay:1.2s"/>
+      <text x="728" y="211">test</text>
+      <path class="tick" d="M686 204l6 6 11-12" fill="none" stroke="#3fb950" stroke-width="3" style="animation-delay:1.2s"/>
+
+      <rect class="stage" x="672" y="242" width="296" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5" style="animation-delay:1.8s"/>
+      <text x="728" y="269">docker build + scan</text>
+      <path class="tick" d="M686 262l6 6 11-12" fill="none" stroke="#3fb950" stroke-width="3" style="animation-delay:1.8s"/>
+
+      <rect class="stage" x="672" y="300" width="296" height="40" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5" style="animation-delay:2.4s"/>
+      <text x="728" y="327">deploy</text>
+      <path class="tick" d="M686 320l6 6 11-12" fill="none" stroke="#3fb950" stroke-width="3" style="animation-delay:2.4s"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="383" rx="18" fill="none" stroke="#30363d"/>
+</svg>
