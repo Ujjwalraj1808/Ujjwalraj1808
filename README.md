@@ -5,7 +5,7 @@
 <br>
 
 <a href="https://ujjwalraj.in"><img src="https://img.shields.io/badge/Portfolio-ujjwalraj.in-58a6ff?style=for-the-badge&logo=astro&logoColor=white&labelColor=0d1117" alt="Portfolio: ujjwalraj.in"></a>
-<a href="https://www.linkedin.com/in/ujjwal-raj-2569a9228"><img src="https://img.shields.io/badge/LinkedIn-Ujjwal_Raj-0a66c2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn: Ujjwal Raj"></a>
+<a href="https://www.linkedin.com/in/ujjwalraj18"><img src="https://img.shields.io/badge/LinkedIn-Ujjwal_Raj-0a66c2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn: Ujjwal Raj"></a>
 <a href="https://github.com/Ujjwalraj1808"><img src="https://img.shields.io/badge/GitHub-Ujjwalraj1808-e6edf3?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub: Ujjwalraj1808"></a>
 
 </div>
@@ -88,7 +88,7 @@ I'm looking for **entry-level DevOps, Cloud and MLOps roles**. The quickest way 
 <div align="center">
 
 <a href="https://ujjwalraj.in"><img src="https://img.shields.io/badge/Portfolio-ujjwalraj.in-58a6ff?style=for-the-badge&logo=astro&logoColor=white&labelColor=0d1117" alt="Portfolio: ujjwalraj.in"></a>
-<a href="https://www.linkedin.com/in/ujjwal-raj-2569a9228"><img src="https://img.shields.io/badge/LinkedIn-Ujjwal_Raj-0a66c2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn: Ujjwal Raj"></a>
+<a href="https://www.linkedin.com/in/ujjwalraj18"><img src="https://img.shields.io/badge/LinkedIn-Ujjwal_Raj-0a66c2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn: Ujjwal Raj"></a>
 <a href="https://github.com/Ujjwalraj1808"><img src="https://img.shields.io/badge/GitHub-Ujjwalraj1808-e6edf3?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub: Ujjwalraj1808"></a>
 
 </div>
