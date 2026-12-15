@@ -20,6 +20,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    if: github.event_name != 'schedule' || github.repository == 'Ujjwalraj1808/Ujjwalraj1808'
     timeout-minutes: 5
     steps:
       # Actions are pinned to full commit SHAs (tag in the comment).
