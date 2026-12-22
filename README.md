@@ -48,6 +48,8 @@ My site with an AI assistant: Astro on Cloudflare Pages, checked by GitHub Actio
 
 ## Open source
 
+- **[Trendyol/kafka-konsumer #216](https://github.com/Trendyol/kafka-konsumer/pull/216)** (merged): cancels the old integration-test run when a new commit is pushed to a pull request
+- **[maboloshi/github-chinese #884](https://github.com/maboloshi/github-chinese/pull/884)** (merged): stopped the browser extension from being built twice for the same commit
 - **[OpenAPITools/openapi-generator #26082](https://github.com/OpenAPITools/openapi-generator/pull/26082)** (merged): stopped a Java Dubbo sample workflow from running twice per commit
 
 ## Tech stack
